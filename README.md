@@ -10,7 +10,7 @@ It is closely connected to my broader thesis work, but this repo is more practic
 A PyTorch-based experiment for testing GPT-2 on wh-question answering tasks.
 
 ### [`morphology_test.py`](./morphology_test.py)
-A small evaluation script inspired by Berko’s wug test, focused on morphological generalisation.
+A small evaluation script inspired by Berkoâs wug test, focused on morphological generalisation.
 
 ### [`text_completion_eval.py`](./text_completion_eval.py)
 A text completion evaluation script using prompts related to child-directed speech and language modelling.
@@ -26,7 +26,7 @@ It reflects my interest in combining computational linguistics with practical de
 
 ## Research Interests
 
-More broadly, I’m interested in the intersection of:
+More broadly, Iâm interested in the intersection of:
 
 - computational linguistics
 - transformer-based NLP
@@ -69,4 +69,4 @@ University of Siena, 2021.
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/majid-jafari-39010413b/)
-- Email: `m.jeffrey2023@gmail.com`
+- Email: [m.jeffrey2023@gmail.com](mailto:m.jeffrey2023@gmail.com)
